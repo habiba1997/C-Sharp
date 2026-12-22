@@ -1,2 +1,5 @@
-# C-Sharp
-C# - Arduino Beginner Project Project ( Form 1 is about solving 1st and 2nd order Equations while Form 2 is used to Connect the C# Project to the Arduino )
+# C# and Arduino exercises
+
+A Windows Forms project combines an equation solver with a separate interface for connecting to an Arduino.
+
+The first form solves linear and quadratic equations. The second covers device communication.
